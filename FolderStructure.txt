@@ -1,0 +1,14 @@
+reverse_image_search/
+│
+├── app.py
+├── feature_extraction.py
+├── features.npy
+├── image_paths.npy
+│
+├── static/
+│   ├── images/        # Put dataset images here
+│   ├── uploads/       # User-uploaded temp images
+│
+└── templates/
+    ├── index.html
+    └── results.html
